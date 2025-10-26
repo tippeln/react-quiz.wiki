@@ -82,8 +82,8 @@ https://github.com/ikatyang/emoji-cheat-sheet/blob/github-actions-auto-update/RE
 # 🗑️  `:wastebasket:` 削除（Removal）
 # 🚧  `:construction:` WIP(Work In Progress)
 #  :octocat:  `octocat`
-' :art: ' 
 
+# 絵文字一覧
 mark | char | ex
 --- | --- | ---
 🎨 | `:art: `| コードの構造/フォーマットを改善する。
